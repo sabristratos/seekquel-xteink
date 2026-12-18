@@ -361,7 +361,7 @@ test("the exit template renders to the body the server reads, and an unknown val
   const request = page.fileJson("device.json").events["reader.exit"].request;
   const body = JSON.parse(render(request.body, { cfg: page.fileJson("config.json"), event: EXIT }));
 
-  assert.deepEqual(body, { end_percent: "100", event_id: EXIT.id, ts: 1757790000, client: "crosspoint-reader", plugin_version: VERSION });
+  assert.deepEqual(body, { end_percent: "100", percent: "100", event_id: EXIT.id, ts: 1757790000, client: "crosspoint-reader", plugin_version: VERSION });
   assert.equal(render(request.headers["X-Book-Path"], { cfg: {}, event: EXIT }), EXIT.book);
   assert.equal(JSON.parse(render(request.body, { cfg: {}, event: { ts: "0" } })).end_percent, "{event.end_percent}");
 });

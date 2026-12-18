@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2
+
+- Finished books are marked read on CrossPoint builds from before November 2026 too. Those builds do not report the end of the visible page, so the reader's place in the book is sent alongside it. After updating, open the card on the reader's Plugins page once, then leave File Transfer.
+
 ## 1.2.1
 
 - Fixes reading time not being sent after updating the plugin in place: opening the card now sets sending back up if the update left it off. If you updated to 1.2.0 and nothing arrived, open the card on the reader's Plugins page once, then leave File Transfer.

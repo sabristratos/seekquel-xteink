@@ -33,10 +33,10 @@ After at least ten seconds of reading, CrossPoint records a session: the book's 
 
 The file's path on the memory card is sent too, so a book Seekquel does not recognise yet can be shown to you by its file name.
 
-Two more things are sent only for accounts in Seekquel's beta, and the card asks Seekquel each time it opens whether yours is one:
+Two more things are sent when Seekquel has them open for your account, and the card asks Seekquel each time it opens:
 
 - **Finished books.** When you leave a book, the reader sends how far through it you were. On the last page or the end screen, Seekquel marks the book read if your sessions show you read through it on your Xteink, at a believable pace, in the last 30 days. Jumping to the end does not count.
-- **Highlights.** The card turns on the reader's own highlights sync. When you choose Sync Progress in a book, the reader sends that book's highlights with its place, and they go to the book's notebook in Seekquel. Nothing is sent back to the reader, and a highlight you delete on the reader stays in Seekquel.
+- **Highlights.** These go only to the server your place syncs with, so they reach Seekquel only when that server is Seekquel. The card turns on the reader's own highlights sync. When you choose Sync Progress in a book, the reader sends that book's highlights with its place, and they go to the book's notebook in Seekquel. Nothing is sent back to the reader, and a highlight you delete on the reader stays in Seekquel.
 
 Nothing else is sent.
 

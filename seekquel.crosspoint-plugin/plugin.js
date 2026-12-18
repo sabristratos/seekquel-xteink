@@ -213,7 +213,7 @@ CrossPoint.registerPlugin((container, api) => {
 
   function exitBody() {
     return (
-      '{"end_percent":"{event.end_percent}","event_id":"{event.id}","ts":{event.ts},' +
+      '{"end_percent":"{event.end_percent}","percent":"{event.percent}","event_id":"{event.id}","ts":{event.ts},' +
       `"client":"${WIRE_CLIENT}","plugin_version":"${version}"}`
     );
   }
