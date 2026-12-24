@@ -221,6 +221,22 @@ test("connecting a reader that syncs its place with another server keeps every s
   page.button("Sync my place with Seekquel instead");
 });
 
+test("connecting a reader signed in to the default CrossPoint Sync, with no server typed, keeps every setting", async () => {
+  const signedIn = { koServerUrl: "", koUsername: "schwingi", koPassword: "secret", koServerType: 0 };
+  const page = await mount({
+    settings: defaultSettings(signedIn),
+    relay: pairingRelay({ pollAnswers: [APPROVED] }),
+  });
+
+  await page.click("Connect to Seekquel");
+  await page.runTimers();
+
+  assert.deepEqual(page.deviceSettings, defaultSettings(signedIn));
+  assert.match(page.text(), /syncs with sync\.crosspointreader\.com, not Seekquel/);
+  assert.doesNotMatch(page.text(), /not Seekquel's|not this reader's Seekquel key/);
+  page.button("Sync my place with Seekquel instead");
+});
+
 test("a sync settings change the reader does not take says so rather than nothing", async () => {
   const page = await mount({
     config: { server: SERVER, key: KEY, send_on_sleep: true },

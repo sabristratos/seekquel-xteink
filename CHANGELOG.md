@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.3
+
+- Connecting no longer moves a reader off CrossPoint Sync when no server address was typed, which is how CrossPoint ships. If an earlier version moved yours, set the sync server to `https://sync.crosspointreader.com` on the reader, sign in with your CrossPoint Sync account again and set the server type to CrossPoint. Reading time keeps arriving in Seekquel.
+
 ## 1.2.2
 
 - Finished books are marked read on CrossPoint builds from before November 2026 too. Those builds do not report the end of the visible page, so the reader's place in the book is sent alongside it. After updating, open the card on the reader's Plugins page once, then leave File Transfer.

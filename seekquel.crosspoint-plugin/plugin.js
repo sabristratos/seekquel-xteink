@@ -3,6 +3,7 @@
 CrossPoint.registerPlugin((container, api) => {
   const SERVER = "https://api.seekquel.app/koreader";
   const SERVER_ADDRESS = "api.seekquel.app/koreader";
+  const DEFAULT_SYNC_ADDRESS = "sync.crosspointreader.com";
   const CLIENT = "xteink";
   const WIRE_CLIENT = "crosspoint-reader";
   const PLACEHOLDER_PASSWORD = "seekquel";
@@ -271,9 +272,16 @@ CrossPoint.registerPlugin((container, api) => {
     };
   }
 
+  function syncAddress() {
+    const address = normalizedAddress(settings[SETTING.url]);
+    if (address !== "") return address;
+    const username = String(settings[SETTING.username] || "");
+    return username !== "" && username !== config.key ? DEFAULT_SYNC_ADDRESS : "";
+  }
+
   function otherSyncServer() {
     if (!has(SETTING.url)) return null;
-    const address = normalizedAddress(settings[SETTING.url]);
+    const address = syncAddress();
     return address !== "" && address !== normalizedAddress(config.server) ? address : null;
   }
 

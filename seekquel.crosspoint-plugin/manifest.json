@@ -3,7 +3,7 @@
   "title": "Seekquel",
   "description": "Logs your reading time in Seekquel.",
   "author": "Seekquel",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "mount": "settings",
   "compatibility": {
     "firmware_family": ["crosspoint"],
